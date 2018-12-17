@@ -1,25 +1,7 @@
-## Building process
+The VCF Validation Suite is a set of programs that you can **execute in your computer** using a terminal.
 
-At the moment, vcf-validator needs to be compiled from source. Once this is done, no extra installation steps are required and the binary may be used from other Linux systems.
+You can download all three programs (`vcf_validator`, `vcf_debugulator` and `vcf_assembly_checker`) from [here](https://github.com/EBIvariation/vcf-validator/releases). Note that the tools are available for Linux, macOS and Windows.
 
-### Dependencies
+Probably you will be interested in the `vcf_validator` which checks compliance with the [VCF specification](https://samtools.github.io/hts-specs/VCFv4.3.pdf).
 
-The only dependencies are the Boost library core and the Boost.regex module.
-If you are using Ubuntu, the required packages names will be `libboost-dev` and `libboost-regex-dev`.
-
-### Build
-
-In order to create the build scripts, please run `cmake` with your preferred generator. For instance, `cmake -G "Unix Makefiles"` will create Makefiles, and to build the binaries, you will need to run `make`.
-
-In any case, two binaries should be created in the `bin` subfolder: `vcf_validator` (the main application) and `test_validator` (unit tests).
-
-## Running the validator
-
-vcf-validator only needs an input VCF file to be run. It accepts input in two different ways:
-
-* File path as argument: `vcf_validator /path/to/file.vcf`
-* Standard input: `vcf_validator stdin < /path/to/file.vcf` (the input can also come from a pipe)
-
-
-## What does the output report mean?
-TODO
+Read the [README.md](https://github.com/EBIvariation/vcf-validator/blob/master/README.md#run) for the instructions on how to run these tools. Running the tools with `--help` will also explain briefly the available parameters.
