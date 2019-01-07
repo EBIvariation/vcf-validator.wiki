@@ -4,4 +4,4 @@ You can download all three programs (`vcf_validator`, `vcf_debugulator` and `vcf
 
 You may particularly be interested in the `vcf_validator` which checks compliance with the [VCF specification](https://samtools.github.io/hts-specs/VCFv4.3.pdf).
 
-Read the [README.md](https://github.com/EBIvariation/vcf-validator/blob/master/README.md#run) for the instructions on how to run these tools. Running the tools with `--help` will also explain briefly the available parameters.
+Read the [README.md](https://github.com/EBIvariation/vcf-validator/blob/master/README.md#run) for the instructions on how to run these tools. Running the tools with `--help` will also briefly explain the available parameters.
