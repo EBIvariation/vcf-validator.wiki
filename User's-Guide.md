@@ -1,4 +1,4 @@
-The VCF Validation Suite is a set of programs that you can **execute in your computer** using a terminal.
+The VCF Validation Suite is a set of programs that you can download and **execute in your computer** using a terminal.
 
 You can download all three programs (`vcf_validator`, `vcf_debugulator` and `vcf_assembly_checker`) from [the releases page](https://github.com/EBIvariation/vcf-validator/releases). Note that the tools are available for Linux, macOS and Windows.
 
