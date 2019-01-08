@@ -5,12 +5,11 @@ The most important checks have been already implemented and are listed in
 
 ### User experience
 
-* General improvements in the command line interface, including a "help" command
 * Configuration for the way errors are listed (display/hide duplicates)
+* Make errors more understandable (we welcome feedback and suggestions!)
 
 ### Complex validations and quality check
 
-* If a reference genome was provided, the REF column could be compared against it
 * If a pedigree file is provided, the number of mendelian errors could be counted
 
 Please read the document linked above for a more detailed list of complex validations and QC.
